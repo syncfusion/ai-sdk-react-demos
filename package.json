@@ -1,0 +1,60 @@
+{
+  "name": "ai-sdk-react-demos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Syncfusion AI SDK samples for React",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "prepare:browser": "node scripts/prepare-browser.mjs",
+    "prebuild": "npm run prepare:browser",
+    "predev": "npm run prepare:browser",
+    "typecheck": "npm run prepare:browser && tsc --noEmit"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.8.0",
+    "@syncfusion/ai-contract": "*",
+    "@syncfusion/ai-core": "*",
+    "@syncfusion/ai-diagnostics": "*",
+    "@syncfusion/ai-governance": "*",
+    "@syncfusion/ai-providers": "*",
+    "@syncfusion/ej2-barcode-generator": "*",
+    "@syncfusion/ej2-base": "*",
+    "@syncfusion/ej2-buttons": "*",
+    "@syncfusion/ej2-charts": "*",
+    "@syncfusion/ej2-dropdowns": "*",
+    "@syncfusion/ej2-inputs": "*",
+    "@syncfusion/ej2-interactive-chat": "*",
+    "@syncfusion/ej2-material3-theme": "*",
+    "@syncfusion/ej2-navigations": "*",
+    "@syncfusion/ej2-popups": "*",
+    "@syncfusion/ej2-react-barcode-generator": "*",
+    "@syncfusion/ej2-react-base": "*",
+    "@syncfusion/ej2-react-buttons": "*",
+    "@syncfusion/ej2-react-charts": "*",
+    "@syncfusion/ej2-react-dropdowns": "*",
+    "@syncfusion/ej2-react-inputs": "*",
+    "@syncfusion/ej2-react-interactive-chat": "*",
+    "@syncfusion/ej2-react-lists": "*",
+    "@syncfusion/ej2-react-navigations": "*",
+    "@syncfusion/ej2-react-notifications": "*",
+    "@syncfusion/ej2-react-popups": "*",
+    "@syncfusion/ej2-react-splitbuttons": "*",
+    "@syncfusion/ej2-splitbuttons": "*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.5.4",
+    "vite": "^6.4.6"
+  }
+}
