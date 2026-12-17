@@ -99,10 +99,16 @@ export function SamplePage({ route }: { route: SampleRoute }) {
       optionsButton.current?.focus();
     };
     document.addEventListener('pointerdown', onOutside, true);
+    const onApplied = (): void => {
+      setOverlayOpen(false);
+      optionsButton.current?.focus();
+    };
     document.addEventListener('keydown', onKey);
+    document.addEventListener('sample-options-applied', onApplied);
     return () => {
       document.removeEventListener('pointerdown', onOutside, true);
       document.removeEventListener('keydown', onKey);
+      document.removeEventListener('sample-options-applied', onApplied);
     };
   }, [overlayOpen]);
 
