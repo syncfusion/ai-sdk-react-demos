@@ -19,13 +19,13 @@ export function BrowserHeader() {
   useSyncExternalStore(onConnectionChange, getConnection);
   const provider = providerState();
   return <header className="app-header">
-    <a className="app-header__brand" href="#/" aria-label="Syncfusion AI SDK Sample Browser, home">
+    <a className="app-header__brand" href="#/" aria-label="Syncfusion AI SDK React Samples, home">
       <svg viewBox="0 0 320 320" className="app-logo" aria-hidden="true">
         {logoRects.map(([x, y]) => <rect key={`${x},${y}`} x={x} y={y} width="70" height="70" className="app-logo__navy" />)}
         <rect x="186" y="143" width="70" height="70" className="app-logo__orange" />
         <polygon points="248,20 303,67 256,121 202,74" className="app-logo__orange" />
       </svg>
-      <span className="app-header__product">AI SDK Sample Browser</span>
+      <span className="app-header__product">AI SDK React Samples</span>
     </a>
     <DropDownButtonComponent type="button" aria-label="Theme" title="Theme" content={themeMarkup}
       cssClass="app-header__button app-theme-menu" items={themeItems} enableHtmlSanitizer={false}
