@@ -1,0 +1,8 @@
+:root {
+  --primary: #14243a; --accent: #3478f6; --success: #10b981; --danger: #e5484d;
+  --bg: #f7f8fb; --surface: #fff; --text: #17243a; --muted: #788293; --border: #e8edf4;
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px;
+  --radius: 12px; --shadow: 0 1px 3px rgba(20, 36, 58, .06);
+  --font: Inter, Roboto, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif;
+  --sidebar-w: 248px; --rail-w: 88px; --bottom-h: 64px;
+}
