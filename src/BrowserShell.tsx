@@ -30,9 +30,12 @@ export function BrowserHeader() {
     <DropDownButtonComponent type="button" aria-label="Theme" title="Theme" content={themeMarkup}
       cssClass="app-header__button app-theme-menu" items={themeItems} enableHtmlSanitizer={false}
       beforeItemRender={markTheme} select={({ item }) => { if (item.id) setTheme(item.id as ThemeChoice); }} />
-    <ButtonComponent type="button" aria-label={provider.label} title={provider.title} disabled={provider.disabled}
-      cssClass={`e-primary app-header__provider${provider.connected ? ' is-connected' : ''}`}
-      content={provider.content} enableHtmlSanitizer={false} onClick={() => void openAiSettings()} />
+    {provider.online
+      ? <span className={`app-header__chip${provider.connected ? ' is-live' : ''}`} role="status"
+          dangerouslySetInnerHTML={{ __html: provider.content }} />
+      : <ButtonComponent type="button" aria-label={provider.label} title={provider.title} disabled={provider.disabled}
+          cssClass={`e-primary app-header__provider${provider.connected ? ' is-connected' : ''}`}
+          content={provider.content} enableHtmlSanitizer={false} onClick={() => void openAiSettings()} />}
   </header>;
 }
 
