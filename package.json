@@ -11,9 +11,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "prepare:browser": "node scripts/prepare-browser.mjs",
-    "hide-license": "gulp hide-license",
-    "prebuild": "npm run prepare:browser && npm run hide-license",
-    "predev": "npm run prepare:browser && npm run hide-license",
+    "prebuild": "npm run prepare:browser",
+    "predev": "npm run prepare:browser",
     "typecheck": "npm run prepare:browser && tsc --noEmit"
   },
   "dependencies": {
