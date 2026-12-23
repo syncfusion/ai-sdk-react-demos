@@ -11,8 +11,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "prepare:browser": "node scripts/prepare-browser.mjs",
-    "prebuild": "npm run prepare:browser",
-    "predev": "npm run prepare:browser",
+    "hide-license": "gulp hide-license",
+    "prebuild": "npm run prepare:browser && npm run hide-license",
+    "predev": "npm run prepare:browser && npm run hide-license",
     "typecheck": "npm run prepare:browser && tsc --noEmit"
   },
   "dependencies": {
@@ -49,6 +50,7 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "gulp": "^5.0.0",
     "@types/node": "^22.10.0",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
